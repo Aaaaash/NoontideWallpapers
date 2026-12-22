@@ -1,6 +1,6 @@
 # Noontide Wallpapers
 
-5K macOS native dynamic wallpapers (`.heic`) rendered directly on Metal from [Noontide](https://github.com/Aaaaash/Noontide)'s Rothko × Turner oil-on-linen shader.
+5K macOS native dynamic wallpapers (`.heic`) rendered directly on Metal from [Noontide](https://aaaaash.github.io/noontide-web)'s Rothko × Turner oil-on-linen shader.
 
 **English** · [简体中文](README.zh-CN.md)
 

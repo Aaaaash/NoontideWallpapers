@@ -1,6 +1,6 @@
 # Noontide Wallpapers
 
-基于 [Noontide](https://github.com/Aaaaash/Noontide) 的 Rothko × Turner 亚麻油画 Metal 着色器原生渲染的 **5K macOS 动态壁纸**（`.heic`）。
+基于 [Noontide](https://aaaaash.github.io/noontide-web) 的 Rothko × Turner 亚麻油画 Metal 着色器原生渲染的 **5K macOS 动态壁纸**（`.heic`）。
 
 [English](README.md) · **简体中文**
 
